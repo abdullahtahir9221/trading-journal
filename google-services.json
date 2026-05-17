@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "494045934317",
+    "project_id": "tradingjournal-b7b53",
+    "storage_bucket": "tradingjournal-b7b53.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:494045934317:android:1acfa398c2d26c6e34d2e4",
+        "android_client_info": {
+          "package_name": "com.example.tradingjournal"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4oGZDiQu7bxab41tMbAKtjb07MFSbgNI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
